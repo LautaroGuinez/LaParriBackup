@@ -1,0 +1,2089 @@
+[33mcommit 6079d118a17da4e2e545d7310976c017448317a2[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mfirebase[m[33m)[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Fri Jul 25 17:40:19 2025 +0000
+
+    te paso mi service completo y le pegas tu codigo para que quede la funci
+
+[33mcommit 564dd89ddebe6562563f6d772e3b7e47538f613a[m[33m ([m[1;31morigin/firebase[m[33m)[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Fri Jul 25 17:07:14 2025 +0000
+
+    en confirmar , en label de Medio de Pago * deberiamos poner un item acor
+
+[33mcommit 0db38449888472762ac02f5f2c523f3693a37f39[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Fri Jul 25 17:00:21 2025 +0000
+
+    tenemos este problema en  pedido/confirmar
+    
+    Boton (Confirmar y enviar
+
+[33mcommit acd253fb03f089114a1cfa9ae4291006f00b68cc[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Fri Jul 25 16:42:34 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 0eb5d61d53ee1cef4d457ac18c0298edf9d43ece[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Fri Jul 25 16:31:03 2025 +0000
+
+    hagamos esa validacion desde el front
+
+[33mcommit 2a5608724a21d083dd1c2aff9d9ccf0fce706a60[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Fri Jul 25 16:15:05 2025 +0000
+
+    en el panel de admin y de cajero , no deberia poder eliminarze un pedido
+
+[33mcommit 00d2c0a649fb53cf4a8551320d49c6a74af0e750[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Fri Jul 25 16:09:15 2025 +0000
+
+    hagamos  console log de settings para ver que mandamos al back y que nos
+
+[33mcommit 9659471da497b0e19d82a2e96c2c77354e054990[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Fri Jul 25 16:06:14 2025 +0000
+
+    El Front me da el siguiente problema , si cambio todo menos el dni en el
+
+[33mcommit 2235cbeaf7377088adee63359615770f7c8b0ba0[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Fri Jul 25 16:03:29 2025 +0000
+
+    podemos modifcar el campo de dni para que solo acepte numeros ?
+
+[33mcommit 40539884706656300dcb9693b853c77b28707409[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Fri Jul 25 15:49:03 2025 +0000
+
+    me haces un console log del edit de usuarios , tanto lo que enviamos com
+
+[33mcommit dedcacc6e8f5776939087d62f2969bf5bca758b0[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Fri Jul 25 03:41:07 2025 +0000
+
+    Volvé este último cambio para atrás
+
+[33mcommit 5e30a03dc06551ffa7c5f76792afb6178fee731a[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Fri Jul 25 03:39:02 2025 +0000
+
+    A partir de ahora ya no se deberá poder sumar cantidades a través del po
+
+[33mcommit efaa9a445cb8b5d82076a2b73cf3097af87303ab[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Fri Jul 25 03:33:49 2025 +0000
+
+    Necesito que el botón de "Añadir pedido" que se encuentra en el listado
+
+[33mcommit f9f0390eeed0dc24af1ce8b66f944fbcf65af769[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Fri Jul 25 03:28:41 2025 +0000
+
+    Quiero que elimines que puedas elegir las cantidades a través de un pop
+
+[33mcommit b9a42881704efb6e23c7d37f7a94795824f22f4e[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Fri Jul 25 03:24:24 2025 +0000
+
+    No funciona! Tan complicado es quitar esa restricción? Sacala de una vez
+
+[33mcommit 1737f7c8c86dca50e5df7c39be376204dcc7cefe[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Fri Jul 25 03:18:53 2025 +0000
+
+    Último intento. Sigue sin funcionar. Todavía me quedo limitado con el st
+
+[33mcommit 2b5ff82541cdd8d6e84183200d914a4d1c091b36[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Fri Jul 25 03:15:05 2025 +0000
+
+    Sigue sin funcionar :( al querer sobrepasar el stock de un menú cuando s
+
+[33mcommit b5d85f61f9c2e6d6e17f4a594c555a961faa6c39[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Fri Jul 25 03:10:54 2025 +0000
+
+    Veo que entendiste bien la consiga, sin  embargo no puedo sobrepasar el
+
+[33mcommit 0ba6bf57bce1ffb5e2cd0c70d29d0827caf8adc9[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Fri Jul 25 03:06:58 2025 +0000
+
+    Lo que necesito es que cuando se abra el pop up y pueda elegir las canti
+
+[33mcommit c40908f64f22f927a650f2c006360b5f38b7d3fe[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Fri Jul 25 02:59:08 2025 +0000
+
+    Necesito que en el home, cuando se haga un pedido con faltante de stock,
+
+[33mcommit b551fc6ea7829601cac24f246881d11acf99ae80[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Fri Jul 25 02:07:26 2025 +0000
+
+    Necesito que en los pop up que se abren al seleccionar un menú en la pan
+
+[33mcommit 855a2c3880ddf3f31b6da5152122aae4e040cb2f[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Fri Jul 25 01:38:18 2025 +0000
+
+    Necesito que en el listado de pedidos del cocinero y del administrador t
+
+[33mcommit 54f427047775ba947a001a3d18398fb084d9dc5b[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Fri Jul 25 01:14:33 2025 +0000
+
+    También recordá que la cantidad elegida tiene que se trasladada al resum
+
+[33mcommit 4c31ed873121aca4fe73fc94460f29fcbf1a02c4[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Fri Jul 25 01:11:27 2025 +0000
+
+    No es exactamente lo que yo quería. Lo que yo quiero es que la cantidad
+
+[33mcommit 5485232e1725d0e003deb8ee552a8ea23ee10f48[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Fri Jul 25 01:09:03 2025 +0000
+
+    Teniendo en cuenta la api, en caso de ser necesario para modificar algo,
+
+[33mcommit ca9151c23ae4a31386b5e4ad2c876487abd5e217[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Thu Jul 24 20:16:03 2025 +0000
+
+    No me gusta cómo quedó. Quiero que esté en dos filas. En la primera tien
+
+[33mcommit d19359aaa6f45d025c10b552fa8a1b0432700794[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Thu Jul 24 20:10:29 2025 +0000
+
+    Teniendo en cuenta la api, en caso de ser necesario modificar algo, nece
+
+[33mcommit 5cb5fb36b8d18a1dbd90a9647160f3bafb2b3f8d[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 24 01:06:37 2025 +0000
+
+    fijate que en la pagina de kitchen/irders , El boron ver no trae data ,
+
+[33mcommit daa015118b0bb0ce9d8a35d2438f81b2ec6bcb32[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 23 23:33:16 2025 +0000
+
+    revisa porque el paginado no se creo , no se ve
+
+[33mcommit 82350c6ef2d0f8d374347947700e612fb573bae1[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 23 23:30:43 2025 +0000
+
+    Podemos agregar un paginado a productos ? que tenga un maximo de 10 prod
+
+[33mcommit 6ae9d455644ea6837f50b91941b6c24c71f8e098[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 23 23:28:24 2025 +0000
+
+    Hagamos mejor un toast generico que diga , producto creado correctamente
+
+[33mcommit 32f312f95364b12828b9212e1ca629a137b5e0ba[m
+Author: Nabri <brian.burgos@hotmail.com>
+Date:   Wed Jul 23 19:43:50 2025 -0300
+
+    Icono para iOS
+
+[33mcommit 1a0db9ad4ffc8bf9a5fa97bc15c5759e824a06d8[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Mon Jul 21 22:57:55 2025 +0000
+
+    Podrías generar un documento con un instructivo de toda la aplicación co
+
+[33mcommit 891d05aa9324139e90721cea8cd51c8ddbc080a3[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 22:46:47 2025 +0000
+
+    sauce-service.ts:27 [SauceService] getSauces: Respuesta del backend: [{"
+
+[33mcommit 73a7f93a3901bec0065fd1a003f570bba2dace52[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 22:44:49 2025 +0000
+
+    haceme un log en salsas para que nos dice el back en el get }
+
+[33mcommit e9b3fe5877da832645b7f36027020eac164099e4[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 22:42:45 2025 +0000
+
+    nono el getall no es asi , solo el by id
+    
+    exports.getAllSauces = async
+
+[33mcommit 1fba9778b699a2a50d80dcceb67a3ca1be2e027f[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 22:40:46 2025 +0000
+
+    [SauceService] getSauceById: Respuesta del backend para ID 1: {"sauce":{
+
+[33mcommit 8c08a076d0c515492eb74c72e9ea1605dca8ab0a[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 22:38:40 2025 +0000
+
+    ahora tenemos que hacer lo mismo con las  salsas , en el edit de salsas
+
+[33mcommit 7713c50611037c9c3192f4a474d6fea42af3f268[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 22:35:55 2025 +0000
+
+    Esto sigue sin precargar quiero que sepas  y los datos parseados
+    
+    [Cat
+
+[33mcommit d40d5b2ca29780f4fc56050b3b3c6f787b998e6c[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 22:31:42 2025 +0000
+
+    Ahora  no tengo initial data , directamente no hay initial data . Yo qui
+
+[33mcommit 065286f29a0a1e732ad4e71d36e9957166ade913[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Mon Jul 21 22:27:49 2025 +0000
+
+    [EditPage] Pasando initialData al CategoryForm:
+    
+    data
+    :
+    id
+    :
+    1
+    imageU
+
+[33mcommit 427e9f0b6249470a15bc4587e47af0deb686e3d1[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 22:24:00 2025 +0000
+
+    No quiero molestarte pero yo no veo absolutamente nada , no hay data ini
+
+[33mcommit 0246de285015dfb96c2dcdba5c9928d389076513[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 22:21:08 2025 +0000
+
+    sigo sin ver el predata , fijate si es un error en los tipos o lo que es
+
+[33mcommit d3be838744aaa6db8c1d84b22f5e4bf5c61d101d[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 22:18:58 2025 +0000
+
+    Seguimos teniendo el mismo  problema
+    ata
+    :
+    id
+    :
+    1
+    imageUrl
+    :
+    "data:i
+
+[33mcommit 48ef0529f36de6f2ae90d49e7286e0fda3c0fda3[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 22:16:21 2025 +0000
+
+    El problema es que en el form le estamos pasando la imgaen como base 64
+
+[33mcommit 0ff8d8e3f8b00479aa983fd8f19354ff68c20d1a[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 22:13:48 2025 +0000
+
+    ahora si , miremos el preload de editar para que se cargue  que autocomp
+
+[33mcommit 2579aaa72fd65d88d990d2917cc9145a3bc56ffa[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 22:11:49 2025 +0000
+
+    revisa el menu porque me volviste para atras algo que ya teniamos resuel
+
+[33mcommit 7a0fe63841d3687e3967390a426d4cc4c9fa6259[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 22:08:34 2025 +0000
+
+    Volve ambos cambios para atras , yo no te pedi dichos cambios , solo el
+
+[33mcommit 895df77745381c0b308e0867d1ce304fb7dadf62[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 22:05:43 2025 +0000
+
+    estas cambiando cosas  que yo no te habia pedido
+
+[33mcommit 4576fa3fb19a1ed74f00d60ff01bdfae5aca1bc8[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 21:42:17 2025 +0000
+
+    no mira hagamos algo sencillo , quizas esta mal pero es mas facil y nos
+
+[33mcommit c8cb2ad0558d2244c220a030a1fc0e75ee92d2fc[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 21:38:31 2025 +0000
+
+    no , tu razonamiento no esta mal pero el problema no esta ahi , el probl
+
+[33mcommit 8d5dd56abdc86ff5036545b966cc4016874414dc[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 20:42:47 2025 +0000
+
+    primer problema que tengemos
+    
+    [getMenuOptions] Parsed API response:
+    ca
+
+[33mcommit 2de8581e39983939fd0b0ed3b20c0cc57e638e8b[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 20:11:24 2025 +0000
+
+    poneme console logs para ver todo lo que pasa en el  get , update y crea
+
+[33mcommit 58fc12b6d00f4d2ea9dd40f91f700fda1d524d92[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 20:04:37 2025 +0000
+
+    volve el codigo para atras , no queria que toques nada del codigo . Lo r
+
+[33mcommit e55c3f055466f2648948acdc2ab4cbca2c7f77ae[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 19:57:36 2025 +0000
+
+    este es mi modelo de menu en prisma
+    
+    model menuoptions {
+      id
+
+[33mcommit cb5467a556b2a103795773f57dae9e3611f33791[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 19:37:02 2025 +0000
+
+    ahora elimna todoos los console log de debug que tenga el codigo porfa
+
+[33mcommit c08275902c9598eeada50bfb5a862b281953b151[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 19:28:09 2025 +0000
+
+    Tengo una discrepancia , en lo que ve el front y lo que hay en base . Ha
+
+[33mcommit 89c75ecea47fae4b35a63893c4f0c9a23bca31b8[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 19:21:50 2025 +0000
+
+    La categoria se resolvio , el problema de Salsas sigue vigente , haceme
+
+[33mcommit f67415cfb8f853d3ef26ac09d70d64284ee65e10[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 19:17:53 2025 +0000
+
+    Esto es lo que retorna el back
+    
+    newdata {
+      name: 'Lomitos',
+      price:
+
+[33mcommit c9f32f9ff71739cb0a8e9a8892e79dde0709bdeb[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 18:35:44 2025 +0000
+
+    necesito que me hagas console logs en new menu  y add menu  para saber q
+
+[33mcommit 5e5d99925fb3da1b7bffb932f1cb1410acd4da64[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 00:19:39 2025 +0000
+
+    haceme un log de lo que envio cuando quiero usar un nuevo usuario y lo q
+
+[33mcommit 134dea4cbd0fd7d29eeaaec265b3566bd238d6f2[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Mon Jul 21 00:10:15 2025 +0000
+
+    bueno podemos moverloa 3 seg ?  y ya que estas saca todos los console lo
+
+[33mcommit 3d7b925344aeef9911d050420fc3bc78a1d92443[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 23:53:31 2025 +0000
+
+    LOG] Pidiendo datos de caja a: http://localhost:3000/api/cash/range?star
+
+[33mcommit c4b15780fb95cbd3e252a8c300aa21e092404396[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 23:48:00 2025 +0000
+
+    haceme logs para que esta pasando cuando vamos a ver las cajas , quiero
+
+[33mcommit be55af6fabffeae02ee43c05832e83aa2784dc0a[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 23:16:15 2025 +0000
+
+    Ahora revisa la APP y sacame todo los consolelogs para debugear del codi
+
+[33mcommit d9d0d6d4305e436266f5ee94d9edb49748614902[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 23:13:00 2025 +0000
+
+    haceme un console log de cuando pedis los datos de compania para cargar
+
+[33mcommit 830f31b884036d35063b44c51abc82c05e2679a1[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 22:56:07 2025 +0000
+
+    Tu backend convierte las imágenes a data URIs (Base64) y las guarda en l
+
+[33mcommit bb477977315c14394e608096538cf1c757db8683[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 20:46:04 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit a6f088d655636138d0e52e3fb42c6b62f664395d[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 20:37:42 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 2cb0c6b229d5d84e6908083d1a10a9371b292984[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 20:33:47 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 7f63ad7886b6bee395afe32633d75a1b3e2e652d[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 18:55:09 2025 +0000
+
+    ahora  tenemos un error en la ktchen/orders . Podemos ahcer un log de lo
+
+[33mcommit 6e488565a028ff922ca4a9388125d1afdca8ad55[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 18:51:17 2025 +0000
+
+    haceme un log de lo que mandamos en el login y la respuesta del back
+
+[33mcommit 6298260ddc67a048fa727e2c888070161400aa41[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 18:47:32 2025 +0000
+
+    lo volvi a cambiar asi que te convene adaptarlo  al front
+    const login =
+
+[33mcommit 0bc18275c0e5783c9a55d7f680e85cdf17c9f9f0[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 18:44:25 2025 +0000
+
+    esto va a dar error tambien porque lo cambie , ahora es asi
+    
+    const log
+
+[33mcommit de6e107235957b6c1a868daa66bb561308528a1f[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 18:41:58 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 7aa2c92fec5b0234ff23a9c74ad757f9eab870a1[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 18:40:23 2025 +0000
+
+    fijate que me esta dando un error por fuera del login y ni estoy logeado
+
+[33mcommit 42fc5da29c04609fb1de5d6bcb0fa590b3dfbb12[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 18:36:38 2025 +0000
+
+    Lo que te puedo decir esque despuies del login , no puedo ver en el appl
+
+[33mcommit 5b336d8f9dafcded55d3bde66bf47f86ef633f21[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 18:30:56 2025 +0000
+
+    como quedaria mi app js par que funcione con este nuevo enfoque ? pasame
+
+[33mcommit 3b005ce17340239775503ebe1922b4947385cf08[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 18:16:58 2025 +0000
+
+    199 |     const payload = { email, password };
+      200 |     try {
+    > 201 |
+
+[33mcommit 4e1e2ad2b3a4ef6a4dd75e83f0078c637f44b87d[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 18:12:07 2025 +0000
+
+    cambie esto
+    
+       res.cookie("user", token, { httpOnly: true });
+        retu
+
+[33mcommit 7e6e7c8edbc29aba4ac4008416cf8f40ae2e5df0[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 18:06:25 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 2efce6ea8fbebeba32db1a4fb843c6478a57df05[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 18:03:23 2025 +0000
+
+    ahora el problema es que el front esta mandando  esto como undefined
+
+[33mcommit cc4a7f1b65444814fbffe83757206fc46c5fa07b[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 17:51:52 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit fd9b5e249a86cb65bc609da22dcb7cf7698752c0[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 17:41:28 2025 +0000
+
+    Estoy logeado con un usuario de rol 2 , en el panel de cajero no me deja
+
+[33mcommit e70190982835653b1ca4dea81ae0d7734c22e867[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 17:32:29 2025 +0000
+
+    ahora viene la parte complicada porque no te voy a poder ayudar mucho .
+
+[33mcommit 0015fd014d50e731902b18658b3dc62fbc640882[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 16:18:20 2025 +0000
+
+    es router.use('/users', userRoutes) no http://localhost:3000/api/auth/lo
+
+[33mcommit 2da0cc6b95f21ab321a264ea6d613db114df67d3[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 16:15:48 2025 +0000
+
+    haceme  console logs del login para poder ver que envio al back  y su re
+
+[33mcommit cc347dad58a7676b1ce05022be6636bdff1f194f[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 16:05:21 2025 +0000
+
+    dale empecemos por ahir
+
+[33mcommit 4340fdab5c84802acec976e8fe9e65118cb73873[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 15:56:49 2025 +0000
+
+    bien ahora borra todo los console logs que pusimos para debugear el codi
+
+[33mcommit c1e1eb41d78f3d05f5df1ef0a97adae0359ae32f[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 15:50:16 2025 +0000
+
+    2025-07-20. Asegurando que exista...
+    daily-cash-record-service.ts:46 [da
+
+[33mcommit 263ba4c654aab0cd142ac9f1460d2c4e277dadb0[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 15:48:28 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 3409d9df9aa7bfb986fcac40915c3fe8d5c202b6[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 15:47:05 2025 +0000
+
+    TE voy a pasar todo el service del back y las routes . Algo rompimos y e
+
+[33mcommit 226b84e6d8103a242f0a19791d8dcbc6a44d6145[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 15:42:41 2025 +0000
+
+    daily-cash-record-service] Error fetching record directly for 2025-07-20
+
+[33mcommit 989282f7f1e41df08f6cf086a2264881117fd46e[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 15:39:06 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 2b6627535ada91b44427e747fbbc6e1f77e2c20f[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 15:36:10 2025 +0000
+
+    Te paso la respuesta
+    result
+    :
+    manualEntriesCount
+    :
+    2
+    records
+    :
+    Array
+
+[33mcommit 318eca55bf5d4fde037cb24d70f3147aa697bc0a[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 15:32:50 2025 +0000
+
+    {result: {…}}
+    result
+    :
+    manualEntriesCount
+    :
+    2
+    records
+    :
+    Array(2)
+    0
+    :
+
+[33mcommit 18117159fc4b036cf41368c691d77f693f4d5393[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 15:26:29 2025 +0000
+
+    igual quiero que el front siga trbajando como esta eh , solo agrega la l
+
+[33mcommit f616c22246bd5ab319166ecbc22b7d14e883e981[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 15:05:38 2025 +0000
+
+    me gustaba mas el estilo anterior , no se puede  solo modifcar el color
+
+[33mcommit 7576b29f0ee94de5a3a8c70c6ec01c29aa33abdf[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 15:02:08 2025 +0000
+
+    podes ponerle a esto  un estilo mas vivo , se ve muy oscuro y no resalta
+
+[33mcommit 68cf3d19336b59a5e0b3b5b5e0656911deacfe55[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 14:59:41 2025 +0000
+
+    dentro de caja , fijate que el label que muestra esto :
+    
+    GRAN TOTAL DE
+
+[33mcommit 31bf3b1b80b175fecdc3895871c1b9b25b6f5346[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 04:14:54 2025 +0000
+
+    daily-cash-record-service.ts:99 [daily-cash-record-service] ADD MANUAL E
+
+[33mcommit c64e1a6fb2f889102593b15e47fa4077dff306b1[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 03:56:48 2025 +0000
+
+    estamos igual , analiza bien el frontend porque todos los log me dan que
+
+[33mcommit c1e9fdd3a8597517186f5e6bcb91772b42fd68b3[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 03:51:23 2025 +0000
+
+    te falto aca
+    
+    [daily-cash-record-service] GET RANGE: Iniciando petición
+
+[33mcommit c89800df1f4b61f4e386a2608d903ae65d33eec0[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 03:25:18 2025 +0000
+
+    haceme un log de todo lo que pedimos a la api y todas las respuestas, po
+
+[33mcommit a675888d2831e8bf074bbfac16b80ee58b42de53[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 03:18:45 2025 +0000
+
+    [DEBUG][daily-cash-record-service] Enviando payload a /manual-entry:
+    
+    e
+
+[33mcommit 9cb9683806d4e997a3b89c39204e8421ebe56713[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sun Jul 20 03:13:33 2025 +0000
+
+    hagamos eso
+
+[33mcommit 14d96bc16c1ee3e8d6dcfa5febe72a531df2aa86[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 23:48:41 2025 +0000
+
+    ya veo el error , date id deberia ser la en campo date de la caja no el
+
+[33mcommit a51fb2b3de8e143e40296352ea432e9f709f0a41[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 23:23:09 2025 +0000
+
+    esta bien , tambien agregame los logs para ver que estamos enviando y qu
+
+[33mcommit 9d1fe33cc60178f74412ef39e9b9694a6af67942[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 23:12:39 2025 +0000
+
+    tenemos errores en esta linea
+    
+    entiendo que porque tenemos que validar
+
+[33mcommit d31ad09311524b508ced78092675d3ca7d8c93f0[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 23:08:43 2025 +0000
+
+    tengo este error en el edit , la respuesta del back es esto
+    
+    [DEBUG] get
+
+[33mcommit 10860db2cc24e853fc7c7c41889a4374fb04060c[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 23:04:24 2025 +0000
+
+    haceme un log del get que llena el combo en el from y tambein de la resp
+
+[33mcommit 02403c925f50756ac6d426d350106c983efaec06[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 23:02:52 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit e95d28d4dfd24314f89f78cd4eac6b0f25aa2628[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 22:50:34 2025 +0000
+
+    [DEBUG] Respuesta del backend (texto): {"data":{"id":1,"name":"Lomitos",
+
+[33mcommit 11fa8f52c66ca5ccaf74f79bebd8b19d6c1f7945[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 22:48:56 2025 +0000
+
+    entiendo que hacemos un get al item por el id no ? haceme un console log
+
+[33mcommit f440505a456a9c48529174d598424cd3a2fdc102[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 22:47:21 2025 +0000
+
+    podemos hacer que el edit precargue la data del id del item  al que vamo
+
+[33mcommit 65a39870558a564ce27090f18b5d0b0721562a90[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 22:41:23 2025 +0000
+
+    [caja-item-service] Respuesta del backend recibida:
+    
+    tengo esta respues
+
+[33mcommit 50fb42b56d292f4b905512589b4e52486f6f8ab1[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 22:36:27 2025 +0000
+
+    haceme un console log de items new para ver que enviamos al back y tambi
+
+[33mcommit 829f614fab688ff2d4877244f3d1320202eb20dc[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 22:34:38 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 3a6932d7456c8bfb49246b72fda60527a8ad4388[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 22:29:52 2025 +0000
+
+    podemos ponerle un tope o un paginado pára no llenar la pagina de pedido
+
+[33mcommit 7ab650f9fdbad7bef24b453729f49cbc1a0dfe9e[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 20:17:24 2025 +0000
+
+    Esta casi bien , pero los numeros se ven mal , osea no hay data o esta r
+
+[33mcommit 8c5b2e193225de414bba5be8b07ea957ee155479[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 20:13:29 2025 +0000
+
+    Sigue pasando lo mismo
+    
+    [daily-cash-record-service] Record for 2025-07-
+
+[33mcommit b3730f3564b09ac2bd5132db6f055d810fb30199[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 20:10:06 2025 +0000
+
+    si aplica los cambiso
+
+[33mcommit 50bed2740aebbbf7cc25abc1797fba5801bfae7c[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 20:02:55 2025 +0000
+
+    ahora responde esto
+    {result: {…}}
+    result
+    :
+    records
+    :
+    Array(1)
+    0
+    :
+    {i
+
+[33mcommit 46b1d69447844fe457d5fb474118752a0be9d2d4[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 19:52:47 2025 +0000
+
+    haceme un console log de lo que pedimos  y lo que nos retorna el back pa
+
+[33mcommit 035100ab0c3ce33557ca457524e4c7d0eb668782[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 19:49:15 2025 +0000
+
+    ahora si , esta version final deberia de funcionar sin problemas ! no ca
+
+[33mcommit d215b3d34d6153ebe744687568560e1104a981f0[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 17:42:59 2025 +0000
+
+    seguimos en la misma , seguis sin mandar el unit price , porque esta pas
+
+[33mcommit 537c46c5086df16a44f613b493638253ac3284e4[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 17:39:10 2025 +0000
+
+    intercept-console-error.ts:41 [order-service] Error creating order: Erro
+
+[33mcommit 4983b6ae20ccbfe5fca2d0fbb770191bdde98313[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 17:36:14 2025 +0000
+
+    tenemos este error
+    C:\Users\Ariadna\Desktop\Parrilla de Leo\parrilla\se
+
+[33mcommit dab3af71c6ae16ac8dc61651e8d0fb2e387c117a[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 17:32:36 2025 +0000
+
+    Cuando le doy a crtear order desde admin new order me da este error
+    
+    or
+
+[33mcommit 60e1a81be18d26df3685cd5a46b53ed22cdc57d4[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 17:29:43 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit ff1085d163eb3b2304bce06481974b6c6c0b2815[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 03:20:16 2025 +0000
+
+    intenta eso dale
+
+[33mcommit f0fffb0aa4eda280e54dfee4a70c104a35a2033d[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 03:12:20 2025 +0000
+
+    Yo eso te lo entiendo , mi problema es que etamos trabados en el pazo 1
+
+[33mcommit 0288afe3a3441732a60efce25d21c428e0054183[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 02:59:34 2025 +0000
+
+    Manejar Múltiples Registros: Modificaré la lógica para que, si recibe va
+
+[33mcommit 0fcc6b3d8637c8a6b59d1aa803bd58e49895788c[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 02:46:53 2025 +0000
+
+    hice un cambio y la puse arriba de todo , no cambies codigo solo decime
+
+[33mcommit 8feca15a07220d48f97532641feca521498a2e5f[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 02:27:04 2025 +0000
+
+    bueno con esta data que tenes , podemos hacer que  admin/caja muestre al
+
+[33mcommit 249ea3f88905c135b5eea3fe2a3372fbf6af591f[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 01:56:27 2025 +0000
+
+    bueno ahora con todo este analices , tratemos de modificar el dailtycash
+
+[33mcommit 879d593d32e6b82fbf4db34b8a03a1c20cf7fa1e[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 01:39:54 2025 +0000
+
+    En el page de getcaja , haceme un console log de  lo que enviamos al bac
+
+[33mcommit 8e9f167b9fa9546c2a6d5d89aee8f19579ab7c1e[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 01:26:44 2025 +0000
+
+    Con esta data que te di , necesito que adaptes el frontend de  daily-cas
+
+[33mcommit 9f8e727a71ffc471d59210acd24f5e0831c333cc[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 01:18:00 2025 +0000
+
+    bueno intentalo ,
+
+[33mcommit 9aa182d8087f6c7ebc081a86cda17c6eaec21cdd[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 01:08:19 2025 +0000
+
+    const getProductById = async (req, res, next) => {
+      try {
+        const id
+
+[33mcommit 5096a7a148ef5ba8b6a190d1c4b5d0f9ddcb13c4[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Sat Jul 19 00:47:11 2025 +0000
+
+    fijate que cuando envio un prodcuto nuevo , no estoy mandando bien el fi
+
+[33mcommit 24a387c33b0c38bfd90c621404ea65217d5dc47a[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Fri Jul 18 22:36:49 2025 +0000
+
+    haceme un console log del objeto que enviamos al back cuando quiero crea
+
+[33mcommit 84a6f88f549f0218cafe4f6c39187721f3710d00[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Fri Jul 18 04:15:26 2025 +0000
+
+    mira olvida todo lo que paso , ya reverti los cambios yo desde git , en
+
+[33mcommit 79cf8e17f9a2af16dfa611a9dca4b35d089b2801[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Fri Jul 18 03:27:22 2025 +0000
+
+    bueno con toda la informacion que te pase , quiero que rearmemos el serv
+
+[33mcommit a2c0f9f2b75205f41a5881522a602106bc7feb4a[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Fri Jul 18 01:25:58 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 5b7bf4d77bc735376e8ccaf153c57ec4c5ddc213[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Fri Jul 18 01:19:17 2025 +0000
+
+    tenes que mandarme el personalizable  y permitesalsas al back , como est
+
+[33mcommit 997804f0ed60ec6700a5bce10d1f02fd98f17dd5[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Fri Jul 18 01:13:21 2025 +0000
+
+    bueno cambia el front para que envie los id dentro de un array ,, del ba
+
+[33mcommit a0d2e0004ef0475f5a3e249b35f90a819457cbdb[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Fri Jul 18 01:02:54 2025 +0000
+
+    me seguis mandando como string el category id
+    
+      categoryId: 1 (type:
+
+[33mcommit cbb3926b109eec4d6b4134823fc3a47210e34b91[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Fri Jul 18 01:01:08 2025 +0000
+
+    mandame el id de category como  int no como string
+
+[33mcommit f23047b09c970e105a0b9d91aed361d0acd84834[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Fri Jul 18 00:58:05 2025 +0000
+
+    haceme un log de loq ue mandamos al update y la respuesta del back  asi
+
+[33mcommit 7a6c502bc194db5a0f387b46250b4ee05c989802[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Fri Jul 18 00:55:41 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 6d813579e32b666520da912ceec99932cb03e090[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Fri Jul 18 00:52:38 2025 +0000
+
+    No escribas backend en este codigo NUNCA  , el backend es un proyecto ap
+
+[33mcommit 68a8eb946cccca92a8577332ade8ce2af2158092[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Fri Jul 18 00:04:04 2025 +0000
+
+    No , el problema aca es que el update dice que salio bien , pero reviso
+
+[33mcommit a0bf65da1574efb0103b2a6f20c444adc79e4ad2[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 23:57:09 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit c22c70cb4583cb68fa1961ee78bb4318d05c6855[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 23:55:01 2025 +0000
+
+    El problema es que el id se esta enviando como undefined y por eso no se
+
+[33mcommit 0087f0a33abeea322f117047c95798b7d15fed6c[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 23:53:04 2025 +0000
+
+    haceme un console log del objeto que envias y de la respuesta del backen
+
+[33mcommit 8c7fdd03a8b86ec2759464cac5987b67f76cd557[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 23:49:58 2025 +0000
+
+    Es te es el service de update
+    
+    quizqas algo de aca no se esta comporta
+
+[33mcommit f6cf764d794097d82a9a94d70784bf8355a4f5fd[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 23:47:00 2025 +0000
+
+    [sauce-service] Error updating sauce: Error: ID inválido
+    
+    tengo este pr
+
+[33mcommit f8d1f461ff927b576b7ea2b711743d883d7100e1[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 23:39:45 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 1b7f37ecee1c933e2932696dae2ee210d3791022[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 23:36:34 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit f8d55830a29a8284e152518e8f67c235196a19fa[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 23:29:22 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit ca43961858baf2e5d21f4e8ea1b26a324d6a4fde[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 03:32:18 2025 +0000
+
+    para soluciar el error en users, tenemos que primero confirmar que users
+
+[33mcommit a229e5ea0a3a147804f2061f27018c0f04de4b90[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 03:31:10 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 0bc87e664be390208132f737f420434e2da5bfad[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 03:28:41 2025 +0000
+
+    bien , cuando esten en el front  quiero que lea el estado del pedido y s
+
+[33mcommit d2a7d295b84d62fe0634a63375094e1a2e713d9e[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 03:22:39 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit d78f715b194e31fc830c7f048591cf72247653a0[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 03:19:55 2025 +0000
+
+    nono , tenes que mandarle status en el parametro , el el validateAndMapF
+
+[33mcommit 338b00c0632f3056bc9fea890126c3c80b3850bc[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 03:13:49 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 965c61275eab73d2d8c1afe27c7e13957fbb8993[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 03:01:51 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 77f588a51c028d4ce3208b31ac414ebfb0aee374[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 03:01:04 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit f66f4461569ce824774ec32712beafba1f6f001c[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 02:59:55 2025 +0000
+
+    Otra cosa que noto que es que los menu que tiene  sauces en true  , cuan
+
+[33mcommit ca87854a64d791a5ca440935f7d54577d64f3c33[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 02:56:25 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 324c403527d43f3487d9333025a127c4565e699c[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 02:55:02 2025 +0000
+
+    hagamos eso por ahora que sean llamads genericas al company settings y n
+
+[33mcommit 205cb4da7f113b18b5a5bcdad4f15ab1b8ccbe65[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 02:47:45 2025 +0000
+
+    Esto sigue sin poder cargar el confirm , hay forma de debugear errores e
+
+[33mcommit 0cf2a58289f66674448be1ffc3ea1ba989c890dd[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 02:44:27 2025 +0000
+
+    hay algun dato mas que espére como array ? porque sigue sin cargar el co
+
+[33mcommit 43f70a849e764d98e8ccd55cf62b27c96954aca7[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 02:40:47 2025 +0000
+
+    Sigue sin avanzar, entiendo que el problema esta en cuando carga el conf
+
+[33mcommit bbd4341b8206c10773f58eb7d866afb42ec8349d[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 02:37:51 2025 +0000
+
+    Sigue la pagina en el login de confirmacion , no avanza . Podemos analiz
+
+[33mcommit ac56af5809c2fad9c34282b5ea7a5f6341d1926c[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 02:30:29 2025 +0000
+
+    bueno cambiemos en el front lo que analizaste
+
+[33mcommit f7b671135fb993d6ed7ae6f68568c424d78e2d95[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 02:17:41 2025 +0000
+
+    haceme un console log del  new menu , quiero ver que objeto se le envia
+
+[33mcommit 67c5b132eca83dba7c6a1ceebfe07f98410a2dee[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 01:51:27 2025 +0000
+
+    Podemos precargar los datos de un menu cuando le damos editar ? en form
+
+[33mcommit 68de70aa7f8be9313523d906807302f6c89f26ad[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 01:38:54 2025 +0000
+
+    dale cambia el front vos y yo manejo mejor mi  back
+
+[33mcommit 600f1516ea1ee0ddec66f798a1b810db71df1c1f[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 01:34:51 2025 +0000
+
+    haceme un log de lo que envias , yo te comparto mi service otra ves y mi
+
+[33mcommit 659811564fc41435f54eefbb02648113cb29c889[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 01:31:58 2025 +0000
+
+    esta es la respuesta del back
+    
+    [order-service] Error updating order stat
+
+[33mcommit cf497b46844dc2364c60233c687b7a5890ac778d[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 01:30:37 2025 +0000
+
+    [order-service] Updating status. Request Body: {
+      "status": "cocinado"
+
+[33mcommit 3c1202f0b0663ea0d40f9e35c2a3b65d655f10db[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 01:28:07 2025 +0000
+
+    No le mandes esto al back,"repleteStock": false , solo mandale el nuevo
+
+[33mcommit 9c2fc771fd1437f0039273bc469f679d0cbc7ff1[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 01:24:49 2025 +0000
+
+    haceme un console log de lo que le estamos mandando al back cuando quere
+
+[33mcommit 3f5d3746fd809ad7381071d43959e0be138170d1[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 01:23:25 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit c6181485f7f44a736dedf7363cc7829d588eaa9b[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 01:21:44 2025 +0000
+
+    esto es lo que manda el back
+    
+     {
+          "id": 1,
+          "orderNumber": "1
+
+[33mcommit acf644d2c24e65defb83efae15ee2b4084c6a4bf[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 01:16:36 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit f9840748b1449a9621f5593a0e4746f03b376183[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 01:13:49 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 604f9cc903a966cd94d8d3d21bad7fb23fa864d4[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 01:11:52 2025 +0000
+
+    Cuando tocas el botom ver se ve todo bug , no hay data
+
+[33mcommit afdbd490398508f04a335d0edebdbed1b43a1f16[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 01:09:27 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 3f46645610ad31e3c461cf49963649915d16b655[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 01:08:33 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 164e651b9de706e1ca2ab234988a4f971f9d88bb[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 01:07:47 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 38f628ceea783dac32463597249c4b29dec6ee4f[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 01:06:06 2025 +0000
+
+    cambiemos eso ahora
+
+[33mcommit 18fec035a1741dbc7bf3aaab3a9da02d15dff570[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 01:02:14 2025 +0000
+
+    sigo sin verlos , revisemos esto porfavor
+    
+    Añade console.log en fetchDa
+
+[33mcommit 4bb0491ec45936398e5301b2d6f2e6716f47fda9[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 00:58:54 2025 +0000
+
+    Esta todo bien salvo que no se ven las orders ,  llegan desde la api per
+
+[33mcommit 29e0d28573cc12be71070af00eb2655b6eddf16c[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 00:53:54 2025 +0000
+
+    no entendiste bien pero bueno hagamos una cosa , volve todos los commits
+
+[33mcommit c6cd988c1dc2d713d92258e958e8406d8dbf3312[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 00:43:33 2025 +0000
+
+    bien podes volver a ese punto en el codigo ? osea que el codigo sea exac
+
+[33mcommit a487e15b023446c89765e6343cc0fd79adbff015[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 00:37:41 2025 +0000
+
+    hace todas estas verificaciones y seguro se resuelve
+    
+    El array orders n
+
+[33mcommit a38dad9a749f03614b7c91865acb79b551dd448d[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 00:34:17 2025 +0000
+
+    No tiene que ver con como funcionan los filtros en pantalla sino como se
+
+[33mcommit cbb985d02ed64e406f13752ccb2f3ea112cd107a[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 00:31:25 2025 +0000
+
+    Los datos llegan pero el filtrado esta en un array vacio , el problema e
+
+[33mcommit fd9b6d23e97616931cf72a0077bf8edba4b2f798[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 00:29:37 2025 +0000
+
+    haceme un console log de los pedidos que tiene que mostrar el filtro , p
+
+[33mcommit 76fb2089c8d56590a569354ef30f613ca992e52e[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 00:28:19 2025 +0000
+
+    Fijate el objeto donde estan los pedidos filtrados , porque no se esta r
+
+[33mcommit 38d62640c7f38872835c3f999277d8e5cca8f652[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 00:26:01 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit b6c2bf6a5ccd6ce4d5c2c1adbab5fe4d8676148f[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 00:25:07 2025 +0000
+
+    Porque estas usando el local storage si la idea es que usemos la api par
+
+[33mcommit b462c606301f89fc525d368d9e8b2798321768d2[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 00:21:32 2025 +0000
+
+    Ahora ni siquiera muestra los pedidos ni en cocina ni en orders
+
+[33mcommit f159c2795ccbcb0f2939faa33476d7c4904a0f86[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 00:16:21 2025 +0000
+
+    [HomePage] scrollToField called for ID: "orderTypeSelectionGroup". Eleme
+
+[33mcommit 844b9bdfd3b7abe8b31ac80679e7008eae9cda0e[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 00:09:39 2025 +0000
+
+    Acabo de tener el mismo Toast cuando lo pase a cocinado por lo menos des
+
+[33mcommit 34e6a2afd3a714c9fafbcb5646f77c7e4ac0dffa[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 00:06:42 2025 +0000
+
+    En la pantalla de orders tengo 2 problemas , el primero es que el estado
+
+[33mcommit 1f8289b2c3653d3347ef3c3b49caf4cd01582f7b[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Thu Jul 17 00:01:10 2025 +0000
+
+    Sigo sin ver los productos para ppoder editar el menu a  gusto , sin toc
+
+[33mcommit 03be0ca862e2f7908653724ecada1bf2e5aa01ec[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 23:59:09 2025 +0000
+
+    Estoy veo que a la hora de elegir el pedido en el home , no me deja perz
+
+[33mcommit d0849a802f3bbe7652b899c697a101c6b7e5fa1d[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 17:10:10 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit da9e51bfdc66cd402f34cafa10fb80889dac10d8[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 02:23:18 2025 +0000
+
+    mangengamos el polling  pero que esa cada 1 min , no 5 seg
+
+[33mcommit 210bfbcbc22cfb76dbfd4236f8a401aaddb3ccd3[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 02:19:50 2025 +0000
+
+    ahora si , saquemos el botom de buscar y que funcione como antes el filt
+
+[33mcommit fd0e4a7c0d02a86126c4612be488ad07447d4eeb[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 02:18:47 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 8e4f76281b1efcdf86cd782ac5c1678000a7fa9a[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 02:17:52 2025 +0000
+
+    ambos logs estan en 0 , el problema esta claramente cuando cargamos las
+
+[33mcommit cc2a352f104772040ff51a8c67608102bc8fe6a6[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 02:16:36 2025 +0000
+
+    hagamos un consolelog de filteredOrders para saber que llega ahi  y pode
+
+[33mcommit 0f8f973bd68cc827b4c05a61aa01670e024e2e2c[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 02:06:04 2025 +0000
+
+    Podes agregarle un botom para que en el evento on click se haga la busqu
+
+[33mcommit f5414b0f963405cc039212478c3c2806c0f8a424[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 02:03:38 2025 +0000
+
+    ahora esta en la fecha correcta y sigue sin mostrar ? quizas hay un prob
+
+[33mcommit 8f8b165899182a0fdaa6bab4dc47f4c1651c5d9e[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 02:01:57 2025 +0000
+
+    esto es lo que recibe
+    
+    0
+    :
+    {id: 1, orderNumber: '1752629436234-639', t
+
+[33mcommit 1c91b25d78e6a0346e8604e95446fb98fde77196[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 01:59:56 2025 +0000
+
+    sigo sin ver los pedidos , podes hacer un console.log de la respuesta qu
+
+[33mcommit 8add5a41596f04618edb04804d96cc72a68000a9[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 01:57:29 2025 +0000
+
+    Segun mi DB tengo un pedido confirmado  y si voy a la api lo trae bien
+
+[33mcommit cab7bb11b9501dc6b0f7ced32cc0ae5c9373b1f3[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 01:54:35 2025 +0000
+
+    el menu de cocina sigue sin traer los pedidos , porque es esto ?
+
+[33mcommit 00c840ef8ab7ce41d072fcfd2fcfb870b5633eb7[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 01:52:26 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 988488c4ca431f095c76dbab4339bcbddff7f3b8[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 01:46:56 2025 +0000
+
+    Te paso el metodo que hice en el backend para hacer un update en status
+
+[33mcommit 8324a17a4c48ae4db0ec1bb922676c91df32bfa1[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 01:46:02 2025 +0000
+
+    El menu de cocina deberia traer un pedido que esta en estado confirmado
+
+[33mcommit de3e13e8d2341ce7cfeca4e45378c73c7c91d8df[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 01:43:44 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 77f2da59174fd4ca524497d8aaa57601355a9a09[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 01:40:52 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit bfea41f4155a4c5d38b84c4f0dd168ea8fc38680[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 01:39:59 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit c2a8681b8ca6ba99d24fcbb90c8ce99a99fdd2c4[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 01:39:23 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit da5a80d959ae4392b2c7643eaf9f01b65d16b086[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 01:38:22 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit a4e43e928ad9dfa87fdb41983b75d16b07a4a972[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 01:36:54 2025 +0000
+
+    Hay un bug en el estado , no me aparece en espera ni nada . Puede ser qu
+
+[33mcommit f57db11a13e3634e0356c18d0817f932f0b495cd[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 01:34:35 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 96e4d98311f46330515c815a75eb42c923c40211[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 01:33:26 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit e4861202bfc044f7be1a290d3b135550afb472c4[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 01:32:14 2025 +0000
+
+    Sacame todo los activity logs
+
+[33mcommit 98d699ad59deccb1a9fe07609cd7184a19e5da97[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 01:30:08 2025 +0000
+
+    el problema es que no estas mandando el unit price
+    
+    {
+      data: {
+        tot
+
+[33mcommit 743717fd2ec87ad0f8a0db9358c3fed96ca6e66f[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 01:28:41 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 13e5cb389efaa3616446fce05fd64bb4cb9ec4a6[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 01:19:45 2025 +0000
+
+    ahora tambien te paso mi service completo de order  asi lo analizas y si
+
+[33mcommit b4565310b6b901309bc892b4535777a8fb7e153b[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 01:15:01 2025 +0000
+
+    Puede ser que el backend espera que el status sea en_espera y no en mayu
+
+[33mcommit 9e36e6cdae27482ada6eda19709a90ee503f49e1[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 01:12:19 2025 +0000
+
+    podemos cambiar eso en el front para que pase ?
+
+[33mcommit 8016fe9a9adb08aea02c35c10d33e0c1c7edce58[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 01:09:55 2025 +0000
+
+    Ademas de hacer un fix del error , me haces un console log de la respues
+
+[33mcommit c2941541e38dcdb7223d591652ec93ed257ce4a0[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 01:07:47 2025 +0000
+
+    Te voy a pasar el metodo de mi back , capaz si rte paso el metodo en ves
+
+[33mcommit 1e4fcafce7a0aff895a8c716b8bcd45a7dbe39aa[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 01:05:33 2025 +0000
+
+    Esto es lo que estamos enviando
+    
+    Sending payload to backend: {
+      "order
+
+[33mcommit a36ec208c14d7ed4e4f745cc56cd928abd70138f[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 01:03:36 2025 +0000
+
+    Ademas d hacer un fix a los errores podes agregar un console log de lo q
+
+[33mcommit 52eecfadf7572729ff45057c59fa21cb8b825036[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 01:01:52 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 51740df80cac2fe988b4227e3f44921b2120c406[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 01:00:30 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 03ebc0d151e319c450a0977038ac17b4d864bd6b[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 00:59:16 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 20854de9391627319116e421c5ff32349c4369d6[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 00:54:37 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit afa5c53f3e49dc2ae6e7a5236e3eaabfca1fd251[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 00:52:18 2025 +0000
+
+    Esto es lo que espera recibir mi backend , analizalo y sin tocar el copd
+
+[33mcommit 91f9ff06e2ddd92af1b7fd637fb0f263612c9d15[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 00:47:36 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 46d126f899f27e8d07155d57029081c3f732cd20[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 00:45:38 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 2388b1c542dd873f442e7f9de880c34d23c304fa[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 00:43:47 2025 +0000
+
+    Sigo teniendo el mismo toast en item , podemos sacar el toast o algo par
+
+[33mcommit 30729a474b92149cd3ae430ed4ebf9a834daff40[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 00:41:31 2025 +0000
+
+    No seria mas facil que reciba un array de number en form , te dejo un ej
+
+[33mcommit 1db41917616f42b2332598794c82a12862e64f5b[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 00:36:59 2025 +0000
+
+    El codigo me devuelve un toast que dice : Error en item
+    
+    expected string
+
+[33mcommit 27b20967bec363a8ccf46106122401f1b5fe9a89[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 00:28:21 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit bcfb31e988091638bdf5c4aec5a827e113daa6f9[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Wed Jul 16 00:26:04 2025 +0000
+
+    Mira este el objeto que retorna la Api , no modifiques el codigo pero qu
+
+[33mcommit f25ed8595f6c9b2893cb5ed968bfb7649e70f504[m
+Author: Lautaro Guinez <lautaro95g@gmail.com>
+Date:   Tue Jul 15 01:31:36 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 966d0e00ad054a1e548fb76567134d2d2aed2224[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jul 15 01:24:32 2025 +0000
+
+    revisa el orderform , que este recibiendo un objeto data con un array ad
+
+[33mcommit e3d93f71b1a8b6be0b774ebd1d5607643c7653e6[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jul 15 00:09:56 2025 +0000
+
+    Sigo obteniendo error en la app. Este es el error y los el resultado de
+
+[33mcommit aba98495ca684ec369d002647bc47eb2f142a5d9[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jul 15 00:05:23 2025 +0000
+
+    Necesito que setting-service ya no cargue la información a través de la
+
+[33mcommit 59eaf155c3ff34bc4f1c1bc7c59be62983693cff[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jul 15 00:00:36 2025 +0000
+
+    Si, por favor
+
+[33mcommit 3549f405fe28c62aa0f701254aa46911f646ebb5[m
+Author: unknown <laucha_09@live.com>
+Date:   Mon Jul 14 20:16:22 2025 -0300
+
+    agregando service
+
+[33mcommit 0ee5768c98353d5a8c1921ed70aaa6faacb7f32f[m[33m ([m[1;32mdev[m[33m)[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Mon Jul 14 02:09:50 2025 +0000
+
+    Sigue sin gustarme la estética. Podrías mejorarla? Me gustaría que tenga
+
+[33mcommit 680f95a2db3552630e90a93ce206cf318c328858[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Mon Jul 14 02:01:45 2025 +0000
+
+    Excelente. Ahora necesito que el botón para seleccionar archivos se vea
+
+[33mcommit e34e3cc6b05a8918546adff2dff46b8f9152e9ba[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Mon Jul 14 01:58:19 2025 +0000
+
+    Perfecto. Ahora necesito que el formulario se vea como el de salsas, es
+
+[33mcommit 987e5783e634d2cb5df8149cac3b9d190e547a1c[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Mon Jul 14 01:56:08 2025 +0000
+
+    Podrías volver el cambio para atrás? Necesito que el comportamiento de l
+
+[33mcommit 9bd29f5596f1e490e8c015085d18fb28f2f923a0[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Mon Jul 14 01:54:53 2025 +0000
+
+    Podrías modificar el formulario de categrías tanto en el alta como en la
+
+[33mcommit 49b61987fe2421fa53ea50aff3c7279478f02d08[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Mon Jul 14 01:46:00 2025 +0000
+
+    The NextJS app server is having trouble starting. Please identify what c
+
+[33mcommit 3d6f4cb9b1c859794cf662a1ba403b6495cbcbe2[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Mon Jul 14 01:44:22 2025 +0000
+
+    The NextJS app server is having trouble starting. Please identify what c
+
+[33mcommit 120b0942c4d7d76a0221952550cdc20b76061897[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Mon Jul 14 01:43:10 2025 +0000
+
+    The NextJS app server is having trouble starting. Please identify what c
+
+[33mcommit defa205470740f89945856c26669e63568afc035[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Mon Jul 14 01:40:39 2025 +0000
+
+    The NextJS app server is having trouble starting. Please identify what c
+
+[33mcommit e3653151b8a1e7a0641d9a4337db455459e59d3b[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Mon Jul 14 01:38:20 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit f9621ed6d471a73f37fe841ac10022bd0086503f[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Mon Jul 14 01:36:37 2025 +0000
+
+    A partir de ahora necesito que cambiar todos los service que funcionan c
+
+[33mcommit b3f10206286d192aa879b1fdd6c9f85c66e7c095[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Mon Jul 14 01:32:37 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit c92482c7187f8841106a275036b640ff9180f922[m[33m ([m[1;31morigin/dev[m[33m)[m
+Author: LautaroGuinez <laucha_09@live.com>
+Date:   Sun Jul 13 18:15:32 2025 -0300
+
+    agregando back
+
+[33mcommit d214da8143a92dab004e7b37455f97eff75dcdea[m
+Author: LautaroGuinez <laucha_09@live.com>
+Date:   Sun Jul 13 15:47:17 2025 -0300
+
+    agregando back
+
+[33mcommit f9ef412090a43f42d5718abf4b1855c7ab67fb7c[m[33m ([m[1;31morigin/master[m[33m, [m[1;32mmaster[m[33m)[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jul 8 23:22:44 2025 +0000
+
+    Podrías agregar un botón en el main junto a los botones de paneles que t
+
+[33mcommit 7a4c45dec31da7d7f2a1d8ac8e3bae594c888d46[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jul 8 19:15:12 2025 +0000
+
+    En monitores de notebook sigue viéndose mal. Sugiero que quitemos el bot
+
+[33mcommit 78f9afbb1b5871f0a434a09ced5391745c4606e2[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jul 8 19:10:39 2025 +0000
+
+    Quedó peor que antes. Se ve perfecto en dispositivos de pantallas pequeñ
+
+[33mcommit 42645d483d9672d67b2392339e39d5bf2ad0ca75[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jul 8 19:07:46 2025 +0000
+
+    Dentro del panel de cocinero, cuando quiero visualizar los pedidos, si l
+
+[33mcommit 7abee09d372c522e9a707768f6243ef19df94109[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Mon Jul 7 19:28:41 2025 +0000
+
+    Quedó excelente. Solo falta mejorar el filtro por Tipo. Acá también nece
+
+[33mcommit 8a68ecb840c3a081478d085fc43706b573f1d025[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Mon Jul 7 19:24:51 2025 +0000
+
+    Podríamos hacer el listado de pedidos del panel de cocinero mas responsi
+
+[33mcommit 55b3742b96ff092280ff2d42e54d0a23c5dfe3c5[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Mon Jul 7 19:16:58 2025 +0000
+
+    Ahora necesito un cambio estético en todas las vistas de la página. Serí
+
+[33mcommit 009056b38861a22ef78ee20facd7ede20d419656[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Mon Jul 7 19:01:59 2025 +0000
+
+    Necesito que el perfilde cocinero pueda filtrar los pedidos si son para
+
+[33mcommit fcd810bda65290b28ce05cccf6f9b2e00ddf23a4[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Sun Jun 29 21:01:24 2025 +0000
+
+    Podrías generar un script para crear la base de datos en MySQL en base a
+
+[33mcommit a556d49ccfe6b80a44e086b77187c469de13fdd8[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Sun Jun 29 20:58:46 2025 +0000
+
+    Podrías generar un script para crear la base de datos en SQLServer en ba
+
+[33mcommit 8867a5dd751a5a0883bb73ef9f66b1f647ad4437[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Sun Jun 29 20:37:38 2025 +0000
+
+    En el header podríamos poner "La Parri de Leo", en lugar de "La parri de
+
+[33mcommit 0bbf64d5f27d54ab962914d1e4d9e2161d30381c[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Sun Jun 29 20:31:31 2025 +0000
+
+    La imagen que aparece como banner en el header solo ocupa un espacio muy
+
+[33mcommit ea5e29a6ff8464f4869173509b91000578971d34[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Sun Jun 29 20:26:40 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 9c561cd6ffc20cad1d193054fbff76764e026da0[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Sun Jun 29 20:19:55 2025 +0000
+
+    La imagen debe estar a la misma altura que el logo de la empresa, el nom
+
+[33mcommit 8b99e2efd33859f2ae10344695fb447f42718732[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Sun Jun 29 20:18:18 2025 +0000
+
+    Ahora necesito que el menú principal tenga un banner en el header. La im
+
+[33mcommit d857dbadf920648b2c7f9dc9bb06c6e8e4965231[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Sun Jun 29 20:14:51 2025 +0000
+
+    Mejor hagamos una cosa. Quitemos de las configuraciones generales el nom
+
+[33mcommit 0c408375e41692fe25014a4f963f3a326e9a78e1[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Sun Jun 29 20:09:32 2025 +0000
+
+    Desde el panel de administrador en las configuraciones generales, cuando
+
+[33mcommit 47bf3e7565ea1448f6af123b367b776b74704e6f[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Sun Jun 29 20:01:55 2025 +0000
+
+    Los botones de "Delivery" y "Pick up" ahora se llamarán "Envío a domicil
+
+[33mcommit 3cbc3d0009744320115c526004c391eb1d24939b[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Sun Jun 29 19:55:29 2025 +0000
+
+    En la pantalla /pedido/confirmar necesito que el botón que está en la pa
+
+[33mcommit 5da10a8a4c9874e826a44fbb8aa3149ab8334b48[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Sun Jun 29 19:52:37 2025 +0000
+
+    Al abrir el nuevo pop up, necesito que si tocan el botón cancelar, no lo
+
+[33mcommit cd748e34d8f06f1c10a50f4e315d0767d730348d[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Sun Jun 29 19:45:04 2025 +0000
+
+    Necesito que el botón "Persnoalizar componentes" que se encuentra en el
+
+[33mcommit 7b846fb05730dda2ad3392ab9e9f0fa0ed01d384[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Sun Jun 29 19:40:12 2025 +0000
+
+    El ABM de menú ahora también tendrá un botón para marcar si contiene sal
+
+[33mcommit 01e81a17d00a9b65c286cc43cafb4a4638aa4309[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Sun Jun 29 19:33:03 2025 +0000
+
+    Necesito que el panel de administrador tenga un ABM de Salsas. Tendrán n
+
+[33mcommit 3e8e2b118b688a712cf4034a6dee3b138a184993[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Thu Jun 26 23:34:42 2025 +0000
+
+    Podrías generar un script para crear la base de datos en SQLServer en ba
+
+[33mcommit 50088763659e94d04f1fcdeeaaa5edf59f7f467b[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jun 10 17:36:09 2025 +0000
+
+    También necesito que cuando pase de la vista pedido/confirmar hacia el m
+
+[33mcommit fa915f16fda8684280531c0a3f2099ebac7f2f47[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jun 10 15:32:32 2025 +0000
+
+    No no. Sigue sin funcionar. De hecho, rompiste el código. Ahora cuando t
+
+[33mcommit f9aa7cd4075c2fb7aa78dc7ef8ed2d05bb356f02[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jun 10 15:28:17 2025 +0000
+
+    Hola. Estás ahí?
+
+[33mcommit 2f51b27815314a6a4308e05bc2c55c7f5a43677f[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jun 10 15:18:57 2025 +0000
+
+    Cuando estoy en la vista de pedido/confirmar, tengo un botón que me perm
+
+[33mcommit 712985eacb65c4b4e1c5b8736bafac5ebdc7e62e[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jun 10 15:07:05 2025 +0000
+
+    Necesito que en la caja del día me quites el botón para exportar el bala
+
+[33mcommit e9920bfff0553b927cb228a50454d50be3d26c09[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jun 10 14:47:45 2025 +0000
+
+    Necesito que cuando estoy en el listado de pedidos y quiero ver el detal
+
+[33mcommit 7b4be7f11086142f10ef6771dc55a0f2480505bb[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jun 10 14:10:11 2025 +0000
+
+    Me encanta como quedó. Pero cuando lo veo desde la pantalla de un celula
+
+[33mcommit 4fee2cc7611bf7519901f77eae92c75fd61c7ac7[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jun 10 14:07:29 2025 +0000
+
+    No me convence. Hagamos lo siguiente. Cambiemos el tipo de botón. Ya no
+
+[33mcommit 65159179c47d58b8497baeac6c0af48fa0ecb7b3[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jun 10 14:04:47 2025 +0000
+
+    También necesito que achiques un poco la letra de esas categorías
+
+[33mcommit 85b70dfccbda193a911013221b99bad3a610e792[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jun 10 13:57:35 2025 +0000
+
+    Podríamos hacer que las imágenes de las categorías en la página principa
+
+[33mcommit 0eff30dd084a1ae4a5e6afc0675f0e6adbce7317[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jun 10 13:52:29 2025 +0000
+
+    Puse imágenes en las categorías pero en la página principal no las veo,
+
+[33mcommit afb17b25442e81a4435b9882242096a67d4721b1[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jun 10 04:15:05 2025 +0000
+
+    En la página que muestra los logs, es posible ponerle un paginado?
+
+[33mcommit 7bbbc9d6546c347e326f174b85e3b6dcccfca7c2[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jun 10 04:07:35 2025 +0000
+
+    Necesito que la caja también sume los pedidos que están en estado "Final
+
+[33mcommit 6a98c6ed9011f3708dfd89b6095ddeb62e844554[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jun 10 03:00:04 2025 +0000
+
+    I see this error with the app, reported by NextJS, please fix it. The er
+
+[33mcommit 3cfa9e567264bfcc3549edf5d5cef9d390d333e3[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jun 10 02:50:14 2025 +0000
+
+    Al elegir un si el pedido es Delivery o Pick up sale un mensaje. Necesit
+
+[33mcommit 490abdb36d36794b8bf6046c634bb8363f495e41[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jun 10 02:46:19 2025 +0000
+
+    El error sigue saliendo aunque yo elija un menú que no contiene ese prod
+
+[33mcommit be064b28e4ae7db7008db4ca2ff5d49cc675982d[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jun 10 02:36:20 2025 +0000
+
+    A la lista de productos, quitá la palabra "Incluye"
+
+[33mcommit 8fe745949907c3aade713dbc930a58efb3d997c3[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jun 10 02:33:58 2025 +0000
+
+    Necesito que la lista de productos sea completa
+
+[33mcommit bc1d83d6e37ae1e28206f017f7163e55df0b7020[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jun 10 02:30:24 2025 +0000
+
+    En la pantalla principal, podrías achicar un poco el nombre de los Menú
+
+[33mcommit 2e547de99dd6ff8c76a947c2af73b11c059b7965[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jun 10 02:15:24 2025 +0000
+
+    Pero en la computadora si me deja escribir letras. No se puede cambiar p
+
+[33mcommit 532cd3716fb3a3dd977715af703119b8ee6fc445[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jun 10 01:52:12 2025 +0000
+
+    Necesito que el campo del número de teléfono sea obligatorio y que solo
+
+[33mcommit 245a616ab588a4bd53ecfe1e1f18754f9b40b532[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jun 10 01:48:35 2025 +0000
+
+    Excelente. Ahora necesito que, en la segunda pantalla, haya un campo que
+
+[33mcommit e064f0124a761f7a658effc8ded123d537c678e4[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jun 10 01:43:22 2025 +0000
+
+    Veo que funciona en la pantalla secundaria pero no en la principal. Es d
+
+[33mcommit 1ae6a7bb83ac643c1f04bc7ad89b4dd7900d558d[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jun 10 01:37:20 2025 +0000
+
+    No veo que se esté desplanzado
+
+[33mcommit d1c22bf75d67222cbc840d000fde399901d4a95a[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jun 10 01:34:46 2025 +0000
+
+    Ahora necesito qué, cuando quiero realizar un pedido y no me deja avanza
+
+[33mcommit 1c771b70c6255991e7a5c5978c1dac77b9822ece[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Tue Jun 10 01:30:12 2025 +0000
+
+    Aplicaste el cambio? No veo cambios
+
+[33mcommit 5fb2553dc910ac29cc249cd2e0532d67c640f004[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Mon Jun 9 20:01:47 2025 +0000
+
+    Quitemos la descripción en el ABM del menú
+
+[33mcommit 8d613b9d268893cb827f764cb0ec4cbd9cb3f933[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Mon Jun 9 18:26:49 2025 +0000
+
+    Ahora necesito que, cuando se realice un pedido, solo se haga control de
+
+[33mcommit 6df21481dd996ce15b0fb3c694b6e325312ee5f0[m
+Author: Brian Burgos <briannh91@gmail.com>
+Date:   Mon Jun 9 18:19:41 2025 +0000
+
+    Podríamos quitar la Sugerencia para IA de Imagen en el ABM de las catego
